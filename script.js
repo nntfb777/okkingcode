@@ -1,5 +1,5 @@
 
-const API_URL = "https://99okcode-backend.nntfb777.workers.dev/a/c/claim";
+const API_URL = "https://api.fb777.center/a/c/claim";
 const SITE_KEY = "0x4AAAAAAC_GK-Biwm6cKwbX";
 
 let widgetId = null;
